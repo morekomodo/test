@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UTE University</title>
+    <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Swiper CSS via CDN (Global Load to avoid import errors) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ute: {
+                navy: '#0A1A3C',    // Primary Deep Navy
+                gold: '#C1A170',    // Metallic Gold
+                cream: '#F4F2ED',   // Warm Off-White
+                white: '#FFFFFF',   
+                gray: '#8890A0',    
+                dark: '#050D1F',    // Darker Navy
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['"Libre Baskerville"', 'serif'],
+            },
+            backgroundImage: {
+               'noise': "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.04%22/%3E%3C/svg%3E')",
+               'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'scroll': 'scroll 40s linear infinite',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: 0, transform: 'translateY(20px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)' },
+              },
+              scroll: {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-100%)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #F4F2ED;
+        color: #0A1A3C;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #F4F2ED;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #C1A170;
+        border-radius: 4px;
+        border: 2px solid #F4F2ED;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #0A1A3C;
+      }
+      
+      .swiper-slide {
+        transition-property: transform, opacity;
+      }
+
+      .text-balance {
+        text-wrap: balance;
+      }
+      
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+      }
+    </style>
+    <!-- Import Map for Environments without Build Step -->
+
+  <link rel="stylesheet" href="/index.css">
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.2.0",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
+    "swiper/react": "https://esm.sh/swiper@11.1.0/react?deps=react@18.2.0",
+    "swiper/modules": "https://esm.sh/swiper@11.1.0/modules",
+    "lucide-react": "https://esm.sh/lucide-react@0.344.0?deps=react@18.2.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "swiper/": "https://esm.sh/swiper@^12.0.3/",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+  <script type="module" crossorigin src="./assets/index-CQzdF3rH.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-81vSz3-8.css">
+</head>
+  <body class="antialiased text-ute-navy font-sans selection:bg-ute-gold selection:text-ute-navy">
+    <!-- Noise Overlay for Texture -->
+    <div class="fixed inset-0 bg-noise pointer-events-none z-[60] mix-blend-multiply opacity-50"></div>
+    <div id="root"></div>
+</body>
+</html>
